@@ -1,0 +1,134 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    margin:0;
+    height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+    url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container{
+    width:380px;
+    margin:80px auto;
+    padding:35px;
+    background: rgba(255,255,255,0.95);
+    border-radius:15px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.5);
+    text-align:center;
+    backdrop-filter: blur(10px);
+    animation: fadeIn 1s ease-in-out;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#1e3c72;
+    font-weight:700;
+}
+input{
+    width:100%;
+    padding:12px;
+    margin:12px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    transition:0.3s;
+    font-size:14px;
+}
+
+input:focus{
+    border-color:#1e3c72;
+    outline:none;
+    box-shadow:0 0 8px rgba(30,60,114,0.4);
+}
+
+button{
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:12px;
+    border:none;
+    width:100%;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    letter-spacing:1px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    background: linear-gradient(135deg,#2a5298,#1e3c72);
+}
+
+.success{
+    color:green;
+    margin-top:10px;
+}
+
+.error{
+    color:red;
+    margin-top:10px;
+}
+
+/* Table Styling (Admin Panel) */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:#1e3c72;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f5f5f5;
+}
+
+a{
+    background: linear-gradient(135deg,#28a745,#218838);
+    color:white;
+    padding:6px 14px;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+a:hover{
+    background: linear-gradient(135deg,#218838,#28a745);
+    transform: scale(1.05);
+}
+
+/* Dashboard Button */
+a[href="logout.php"]{
+    display:inline-block;
+    margin-top:15px;
+    background:#dc3545;
+}
+
+a[href="logout.php"]:hover{
+    background:#c82333;
+}
+
+/* Animations */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
